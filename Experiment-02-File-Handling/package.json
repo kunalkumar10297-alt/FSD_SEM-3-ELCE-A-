@@ -1,0 +1,10 @@
+{
+  "name": "exp02-fs",
+  "version": "1.0.0",
+  "description": "Experiment 2: File and Directory CRUD Operations Using Node.js fs Module",
+  "type": "module",
+  "main": "file-crud.js",
+  "scripts": {
+    "start": "node file-crud.js"
+  }
+}
