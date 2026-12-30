@@ -103,6 +103,7 @@ button {
   border-radius: 8px;
   font-weight: 600;
   cursor: pointer;
+  white-space: nowrap;
 }
 
 button:hover {
