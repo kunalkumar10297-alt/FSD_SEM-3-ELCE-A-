@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: sms-backend
+    runtime: docker
+    rootDir: Experiment-12-MERN-Student-System/backend
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: PORT
+        value: 5000
+      - key: MONGODB_URI
+        sync: false
+      - key: CLIENT_ORIGIN
+        sync: false
+
+  - type: web
+    name: sms-frontend
+    runtime: static
+    rootDir: Experiment-12-MERN-Student-System/frontend
+    buildCommand: npm install && npm run build
+    staticPublishPath: dist
+    envVars:
+      - key: VITE_API_BASE_URL
+        sync: false
